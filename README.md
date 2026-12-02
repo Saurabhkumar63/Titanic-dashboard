@@ -181,7 +181,9 @@ Add screenshots of your dashboard here:
 ```markdown
   ## 📊 Dashboard Preview
 
-![Titanic Analytics Dashboard](dashboard.png)
+## Dashboard Preview
+
+![Titanic Dashboard](./dashboard.png)
 ```
 
 
