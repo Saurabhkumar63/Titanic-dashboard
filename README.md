@@ -179,7 +179,9 @@ Some of the major patterns explored in the dashboard include:
 Add screenshots of your dashboard here:
 
 ```markdown
-  ![Dashboard](screenshots/dashboard.png)
+  ## 📊 Dashboard Preview
+
+![Titanic Analytics Dashboard](dashboard.png)
 ```
 
 
