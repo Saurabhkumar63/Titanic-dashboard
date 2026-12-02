@@ -179,16 +179,10 @@ Some of the major patterns explored in the dashboard include:
 Add screenshots of your dashboard here:
 
 ```markdown
-![Titanic Dashboard](assets/screenshots/dashboard.png)
+"C:\Users\hp\Pictures\Screenshots\assetsscreenshotsdashboard.png).png"
 ```
 
-You can add additional screenshots:
 
-```markdown
-![Survival Analysis](assets/screenshots/survival-analysis.png)
-
-![Passenger Analysis](assets/screenshots/passenger-analysis.png)
-```
 
 ## 🚀 Future Improvements
 
