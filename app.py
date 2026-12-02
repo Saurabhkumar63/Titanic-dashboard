@@ -25,7 +25,7 @@ section[data-testid="stSidebar"] {
 }
 
 section[data-testid="stSidebar"] * {
-    color: pink !important;
+    color: #BAE6FD !important;
 }
 
 section[data-testid="stSidebar"] div[data-baseweb="select"] {
