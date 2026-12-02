@@ -179,7 +179,7 @@ Some of the major patterns explored in the dashboard include:
 Add screenshots of your dashboard here:
 
 ```markdown
-"C:\Users\hp\Pictures\Screenshots\assetsscreenshotsdashboard.png).png"
+    dashboard.png"
 ```
 
 
