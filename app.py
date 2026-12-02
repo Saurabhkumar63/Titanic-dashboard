@@ -212,7 +212,7 @@ font-size: 31px;
 #load data
 @st.cache_data
 def load_data():
-    return pd.read_csv(r"E:\data science  project\titanic dashboard\titanic_dataset.csv")
+    return pd.read_csv(r"titanic_dataset".csv")
 df=load_data()
 required_columns=['PassengerId',"Survived","Pclass",'Sex','Age','SibSp','Parch',"Fare","Cabin",'Embarked',
                   ]
