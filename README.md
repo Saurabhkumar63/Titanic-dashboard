@@ -178,11 +178,11 @@ Some of the major patterns explored in the dashboard include:
 
 Add screenshots of your dashboard here:
 
-```markdown
+
 ## Dashboard Preview
 
 ![Titanic Dashboard](https://raw.githubusercontent.com/Saurabhkumar63/Titanic-dashboard/main/dashboard.png)
-```
+
 
 
 
