@@ -179,7 +179,7 @@ Some of the major patterns explored in the dashboard include:
 Add screenshots of your dashboard here:
 
 ```markdown
-    dashboard.png
+    ![Dashboard](dashboard.png)
 ```
 
 
